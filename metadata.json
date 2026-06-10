@@ -1,0 +1,6 @@
+{
+  "name": "Cute Rhythm Game",
+  "description": "A sweet, pastel-colored, simple rhythm game featuring cute characters, interactive Web Audio sounds, and easy keyboard/touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

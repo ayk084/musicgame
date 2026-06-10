@@ -1,0 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@500;700;900&family=Zen+Maru+Gothic:wght@550;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Quicksand", "Zen Maru Gothic", ui-sans-serif, system-ui, sans-serif;
+}
